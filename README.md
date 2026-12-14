@@ -203,7 +203,8 @@ NumberGuessingGameGUI.java
 ---
 
 ## 📄 Full Documentation
-The complete project report is in [`Number_Quest_Project_Documentation.pdf`](Number_Quest_Project_Documentation.pdf).
+[Number_Quest_Project_Documentation.pdf](https://github.com/user-attachments/files/36317561/Number_Quest_Project_Documentation.pdf)
+
 
 ---
 
